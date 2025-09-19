@@ -1,11 +1,12 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { Button } from '@/components/ui/button'
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <div class="p-16">
+    <h1 class="text-4xl text-green-500">You did it!</h1>
+    <Button variant="destructive" class="mt-4">Click me</Button>
+  </div>
 </template>
 
 <style scoped></style>
